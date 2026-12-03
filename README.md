@@ -61,7 +61,7 @@
 | Platform | Details |
 |---------|---------|
 | **💼 LinkedIn** | <a href="https://linkedin.com/in/sb-sagor"><img src="https://img.shields.io/badge/Sagor%20Hassan-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a> |
-| **📧 Email** | <a href="mailto:sagor.softdev@gmail.com"><img src="https://img.shields.io/badge/sheikhsagor725@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a> |
+| **📧 Email** | <a href="mailto:sagor.softdev@gmail.com"><img src="https://img.shields.io/badge/sagor.softdev@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a> |
 | **🌐 Portfolio** | <a href="https://portfolio-eight-snowy-56.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4CAF50?style=flat&logo=google-chrome&logoColor=white"/></a> |
 
 ---
